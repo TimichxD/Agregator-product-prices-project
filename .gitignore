@@ -9,3 +9,5 @@ data/products.csv
 data/images/*
 !data/images/.gitkeep
 data/my_cart.csv
+
+config_local.py

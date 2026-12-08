@@ -17,6 +17,7 @@ class Product:
     category: str
     offers: tuple[Offer, ...]
     image_source: str | None = None
+    brand: str = ""
 
     def offer_for(self, store: str) -> Offer | None:
         return next((offer for offer in self.offers if offer.store == store), None)

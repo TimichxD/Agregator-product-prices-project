@@ -5,6 +5,7 @@ from __future__ import annotations
 import csv
 import hashlib
 import io
+import math
 import os
 import shutil
 import tempfile
@@ -16,6 +17,9 @@ from models.product import Offer, Product
 
 
 REQUIRED_COLUMNS = {"product_id", "name", "unit", "category"}
+IMAGE_EXTENSIONS = {".bmp", ".gif", ".jpeg", ".jpg", ".png", ".webp"}
+MAX_IMAGE_BYTES = 10 * 1024 * 1024
+MAX_CSV_BYTES = 20 * 1024 * 1024
 
 
 class CatalogImportError(ValueError):
@@ -52,7 +56,10 @@ class CatalogRepository:
         if not self.data_path.is_file():
             self._products = []
             return []
-        self._products = self.read_csv(self.data_path)
+        try:
+            self._products = self.read_csv(self.data_path)
+        except csv.Error as error:
+            raise CatalogImportError(f"Некорректный CSV: {error}") from error
         self.last_error = None
         return self.get_products()
 
@@ -80,15 +87,19 @@ class CatalogRepository:
                     raise CatalogImportError(
                         f"Не найден файл изображения для товара «{product.name}»: {source_image}"
                     )
+                if source_image.suffix.lower() not in IMAGE_EXTENSIONS:
+                    raise CatalogImportError(f"Неподдерживаемый формат фотографии: {source_image.name}.")
+                if source_image.stat().st_size > MAX_IMAGE_BYTES:
+                    raise CatalogImportError(f"Фотография превышает 10 МБ: {source_image.name}.")
                 image_folder.mkdir(parents=True, exist_ok=True)
                 if source_image.parent.resolve() == image_folder.resolve():
                     # Повторный импорт уже сохранённого каталога не создаёт новые копии фото.
                     destination_name = source_image.name
                 else:
-                    digest = hashlib.sha256(str(source_image.resolve()).encode("utf-8")).hexdigest()[:12]
+                    digest = hashlib.sha256(source_image.read_bytes()).hexdigest()[:16]
                     destination_name = f"{digest}_{source_image.name}"
                     destination_image = image_folder / destination_name
-                    if source_image.resolve() != destination_image.resolve():
+                    if not destination_image.is_file():
                         shutil.copy2(source_image, destination_image)
                 image_value = f"images/{destination_name}"
 
@@ -98,6 +109,7 @@ class CatalogRepository:
                 "unit": product.unit,
                 "category": product.category,
                 "image": image_value,
+                "brand": product.brand,
             }
             if product.offers:
                 for offer in product.offers:
@@ -118,7 +130,7 @@ class CatalogRepository:
                 temporary_path = Path(file.name)
                 writer = csv.DictWriter(
                     file,
-                    fieldnames=["product_id", "name", "unit", "category", "store", "price", "image"],
+                    fieldnames=["product_id", "name", "unit", "category", "store", "price", "image", "brand"],
                     delimiter=";",
                 )
                 writer.writeheader()
@@ -136,6 +148,8 @@ class CatalogRepository:
             raise CatalogImportError(f"Файл не найден: {csv_path}")
 
         try:
+            if csv_path.stat().st_size > MAX_CSV_BYTES:
+                raise CatalogImportError("Файл каталога превышает 20 МБ.")
             try:
                 content = csv_path.read_text(encoding="utf-8-sig")
             except UnicodeDecodeError:
@@ -151,7 +165,7 @@ class CatalogRepository:
         except csv.Error:
             delimiter = ";"
 
-        reader = csv.DictReader(io.StringIO(content, newline=""), delimiter=delimiter)
+        reader = csv.DictReader(io.StringIO(content, newline=""), delimiter=delimiter, strict=True)
         if not reader.fieldnames:
             raise CatalogImportError("В CSV-файле отсутствует строка заголовков.")
 
@@ -174,6 +188,8 @@ class CatalogRepository:
 
         grouped: OrderedDict[str, dict] = OrderedDict()
         for line_number, row in enumerate(reader, start=2):
+            if None in row:
+                raise CatalogImportError(f"Строка {line_number}: слишком много столбцов.")
             normalized = {
                 key: (row.get(original) or "").strip()
                 for key, original in headers.items()
@@ -200,6 +216,7 @@ class CatalogRepository:
                     "unit": unit,
                     "category": category,
                     "image_source": image_source,
+                    "brand": normalized.get("brand", ""),
                     "offers": OrderedDict(),
                 }
                 grouped[product_id] = entry
@@ -210,6 +227,11 @@ class CatalogRepository:
                     )
                 if not entry["image_source"] and image_source:
                     entry["image_source"] = image_source
+                brand = normalized.get("brand", "")
+                if brand and entry["brand"] and brand != entry["brand"]:
+                    raise CatalogImportError(f"Строка {line_number}: отличается бренд товара.")
+                if brand:
+                    entry["brand"] = brand
 
             store = normalized.get("store", "")
             price_text = normalized.get("price", "")
@@ -233,6 +255,7 @@ class CatalogRepository:
                 category=entry["category"],
                 offers=tuple(entry["offers"].values()),
                 image_source=entry["image_source"],
+                brand=entry["brand"],
             )
             for product_id, entry in grouped.items()
         ]
@@ -254,15 +277,17 @@ class CatalogRepository:
             price = float(normalized)
         except ValueError as error:
             raise CatalogImportError(f"Строка {line_number}: цена должна быть числом.") from error
-        if price <= 0:
-            raise CatalogImportError(f"Строка {line_number}: цена должна быть больше нуля.")
-        return price
+        if not math.isfinite(price) or not 0.01 <= price <= 1_000_000_000:
+            raise CatalogImportError(f"Строка {line_number}: цена должна быть от 0,01 до 1 млрд ₽.")
+        return round(price, 2)
 
     @staticmethod
     def _resolve_image(
         value: str, csv_folder: Path, line_number: int, product_id: str
     ) -> str | None:
         if not value:
+            if Path(product_id).name != product_id or PureWindowsPath(product_id).name != product_id:
+                return None
             image_folder = csv_folder / "images"
             for extension in (".jpg", ".jpeg", ".png", ".bmp"):
                 candidate = image_folder / f"{product_id}{extension}"
