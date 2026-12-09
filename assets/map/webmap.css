@@ -1,0 +1,23 @@
+html, body, #map { width: 100%; height: 100%; margin: 0; padding: 0; }
+body { background: #DBE8D8; }
+#map { background: #DBE8D8; }
+.vyg-marker { background: transparent; border: 0; }
+.vyg-pin {
+    box-sizing: border-box; display: grid; place-content: center; width: 34px; height: 34px;
+    transform: rotate(-45deg); border-radius: 50% 50% 50% 7px;
+    border: 3px solid white; box-shadow: -1px 2px 5px #0005;
+    background: var(--pin-bg); color: var(--pin-fg);
+}
+.vyg-pin b { transform: rotate(45deg); font: 800 14px "Segoe UI", sans-serif; }
+.vyg-cluster {
+    width: 38px; height: 38px; box-sizing: border-box; display: grid; place-content: center;
+    border-radius: 50%; background: #7445A1; color: white;
+    border: 3px solid #EEDFFF; box-shadow: 0 1px 7px #25133265;
+    font: 700 13px "Segoe UI", sans-serif;
+}
+.vyg-tiles-warning {
+    position: absolute; z-index: 700; top: 11px; left: 11px; right: 53px;
+    border-radius: 8px; display: none; padding: 7px 10px; background: #FFFCF0; color: #24372C;
+    font: 600 12px "Segoe UI", sans-serif; pointer-events: none;
+}
+

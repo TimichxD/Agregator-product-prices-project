@@ -1,0 +1,143 @@
+﻿product_id;name;unit;category;store;price;image
+MILK-01;Молоко Простоквашино пастеризованное 3.2%;930 мл;Молочные продукты;Пятёрочка;89.99;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/4f/0e/b0e4d79aaa3fd79f3b3c7c5c6d23.jpg
+MILK-01;Молоко Простоквашино пастеризованное 3.2%;930 мл;Молочные продукты;Магнит;87.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/4f/0e/b0e4d79aaa3fd79f3b3c7c5c6d23.jpg
+MILK-01;Молоко Простоквашино пастеризованное 3.2%;930 мл;Молочные продукты;Чижик;91.50;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/4f/0e/b0e4d79aaa3fd79f3b3c7c5c6d23.jpg
+MILK-01;Молоко Простоквашино пастеризованное 3.2%;930 мл;Молочные продукты;Байрам;85.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/4f/0e/b0e4d79aaa3fd79f3b3c7c5c6d23.jpg
+MILK-02;Молоко Домик в деревне 2.5%;950 мл;Молочные продукты;Пятёрочка;94.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/e8/96/25baed7f9a7b14b8d1e56a48e479.jpg
+MILK-02;Молоко Домик в деревне 2.5%;950 мл;Молочные продукты;Магнит;92.50;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/e8/96/25baed7f9a7b14b8d1e56a48e479.jpg
+MILK-02;Молоко Домик в деревне 2.5%;950 мл;Молочные продукты;Байрам;88.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/e8/96/25baed7f9a7b14b8d1e56a48e479.jpg
+MILK-03;Молоко Веселый молочник 3.2%;900 мл;Молочные продукты;Байрам;76.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/b2/3f/f70b9c5b8a4d5e97d1c8f5a7b923.jpg
+MILK-03;Молоко Веселый молочник 3.2%;900 мл;Молочные продукты;Чижик;79.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/b2/3f/f70b9c5b8a4d5e97d1c8f5a7b923.jpg
+EGG-01;Яйца куриные С0;10 шт;Яйца;Пятёрочка;129.99;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/c5/d9/e4b8a3d5f7e1c9a6d8b4e5f7c9a1.jpg
+EGG-01;Яйца куриные С0;10 шт;Яйца;Магнит;124.99;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/c5/d9/e4b8a3d5f7e1c9a6d8b4e5f7c9a1.jpg
+EGG-01;Яйца куриные С0;10 шт;Яйца;Байрам;119.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/c5/d9/e4b8a3d5f7e1c9a6d8b4e5f7c9a1.jpg
+EGG-01;Яйца куриные С0;10 шт;Яйца;Чижик;127.50;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/c5/d9/e4b8a3d5f7e1c9a6d8b4e5f7c9a1.jpg
+EGG-02;Яйца куриные С1;10 шт;Яйца;Пятёрочка;109.99;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/a8/f3/b7c4e5d8f9a6b3e7d9c4f5a8b7e1.jpg
+EGG-02;Яйца куриные С1;10 шт;Яйца;Магнит;104.50;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/a8/f3/b7c4e5d8f9a6b3e7d9c4f5a8b7e1.jpg
+EGG-02;Яйца куриные С1;10 шт;Яйца;Чижик;112.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/a8/f3/b7c4e5d8f9a6b3e7d9c4f5a8b7e1.jpg
+EGG-02;Яйца куриные С1;10 шт;Яйца;Байрам;99.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/a8/f3/b7c4e5d8f9a6b3e7d9c4f5a8b7e1.jpg
+BREAD-01;Батон нарезной;400 г;Хлеб и выпечка;Пятёрочка;44.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/f7/e4/b8c5d9a6e7f3b4c8d5e9f7a6b8c4.jpg
+BREAD-01;Батон нарезной;400 г;Хлеб и выпечка;Магнит;42.50;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/f7/e4/b8c5d9a6e7f3b4c8d5e9f7a6b8c4.jpg
+BREAD-01;Батон нарезной;400 г;Хлеб и выпечка;Байрам;39.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/f7/e4/b8c5d9a6e7f3b4c8d5e9f7a6b8c4.jpg
+BREAD-01;Батон нарезной;400 г;Хлеб и выпечка;Чижик;43.50;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/f7/e4/b8c5d9a6e7f3b4c8d5e9f7a6b8c4.jpg
+BREAD-02;Хлеб Бородинский;400 г;Хлеб и выпечка;Пятёрочка;49.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/d3/c7/a5f9b8e6d4f7c9a5b8e6d3f7c9a5.jpg
+BREAD-02;Хлеб Бородинский;400 г;Хлеб и выпечка;Магнит;46.50;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/d3/c7/a5f9b8e6d4f7c9a5b8e6d3f7c9a5.jpg
+BREAD-02;Хлеб Бородинский;400 г;Хлеб и выпечка;Чижик;48.50;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/d3/c7/a5f9b8e6d4f7c9a5b8e6d3f7c9a5.jpg
+BREAD-02;Хлеб Бородинский;400 г;Хлеб и выпечка;Байрам;44.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/d3/c7/a5f9b8e6d4f7c9a5b8e6d3f7c9a5.jpg
+BUTTER-01;Масло сливочное Простоквашино 82.5%;180 г;Молочные продукты;Пятёрочка;189.99;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/b9/e6/c4d7f8a5b9e6c4d7f8a5b9e6c4d7.jpg
+BUTTER-01;Масло сливочное Простоквашино 82.5%;180 г;Молочные продукты;Магнит;184.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/b9/e6/c4d7f8a5b9e6c4d7f8a5b9e6c4d7.jpg
+BUTTER-01;Масло сливочное Простоквашино 82.5%;180 г;Молочные продукты;Байрам;179.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/b9/e6/c4d7f8a5b9e6c4d7f8a5b9e6c4d7.jpg
+BUTTER-01;Масло сливочное Простоквашино 82.5%;180 г;Молочные продукты;Чижик;187.50;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/b9/e6/c4d7f8a5b9e6c4d7f8a5b9e6c4d7.jpg
+CHEESE-01;Сыр Российский 50%;200 г;Молочные продукты;Пятёрочка;149.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/e5/d8/c7b9f6a4e5d8c7b9f6a4e5d8c7b9.jpg
+CHEESE-01;Сыр Российский 50%;200 г;Молочные продукты;Магнит;144.50;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/e5/d8/c7b9f6a4e5d8c7b9f6a4e5d8c7b9.jpg
+CHEESE-01;Сыр Российский 50%;200 г;Молочные продукты;Байрам;139.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/e5/d8/c7b9f6a4e5d8c7b9f6a4e5d8c7b9.jpg
+CHEESE-01;Сыр Российский 50%;200 г;Молочные продукты;Чижик;147.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/e5/d8/c7b9f6a4e5d8c7b9f6a4e5d8c7b9.jpg
+CHICKEN-01;Филе куриной грудки охлаждённое;1 кг;Мясо и птица;Пятёрочка;389.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/f9/a7/b5e8c6d9f7a4b8e6c5d9f7a4b8e6.jpg
+CHICKEN-01;Филе куриной грудки охлаждённое;1 кг;Мясо и птица;Магнит;379.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/f9/a7/b5e8c6d9f7a4b8e6c5d9f7a4b8e6.jpg
+CHICKEN-01;Филе куриной грудки охлаждённое;1 кг;Мясо и птица;Байрам;369.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/f9/a7/b5e8c6d9f7a4b8e6c5d9f7a4b8e6.jpg
+CHICKEN-01;Филе куриной грудки охлаждённое;1 кг;Мясо и птица;Чижик;384.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/f9/a7/b5e8c6d9f7a4b8e6c5d9f7a4b8e6.jpg
+CHICKEN-02;Окорочка куриные замороженные;1 кг;Мясо и птица;Пятёрочка;189.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/c8/d6/a5f9b7e4c8d6a5f9b7e4c8d6a5f9.jpg
+CHICKEN-02;Окорочка куриные замороженные;1 кг;Мясо и птица;Магнит;184.50;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/c8/d6/a5f9b7e4c8d6a5f9b7e4c8d6a5f9.jpg
+CHICKEN-02;Окорочка куриные замороженные;1 кг;Мясо и птица;Чижик;192.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/c8/d6/a5f9b7e4c8d6a5f9b7e4c8d6a5f9.jpg
+CHICKEN-02;Окорочка куриные замороженные;1 кг;Мясо и птица;Байрам;179.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/c8/d6/a5f9b7e4c8d6a5f9b7e4c8d6a5f9.jpg
+PASTA-01;Макароны спагетти Makfa;400 г;Бакалея;Пятёрочка;69.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/b7/f4/c9e6d5a8b7f4c9e6d5a8b7f4c9e6.jpg
+PASTA-01;Макароны спагетти Makfa;400 г;Бакалея;Магнит;67.50;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/b7/f4/c9e6d5a8b7f4c9e6d5a8b7f4c9e6.jpg
+PASTA-01;Макароны спагетти Makfa;400 г;Бакалея;Байрам;64.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/b7/f4/c9e6d5a8b7f4c9e6d5a8b7f4c9e6.jpg
+PASTA-01;Макароны спагетти Makfa;400 г;Бакалея;Чижик;68.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/b7/f4/c9e6d5a8b7f4c9e6d5a8b7f4c9e6.jpg
+OIL-01;Масло подсолнечное Олейна;1 л;Бакалея;Пятёрочка;154.99;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/d9/e5/a7c8f6b4d9e5a7c8f6b4d9e5a7c8.jpg
+OIL-01;Масло подсолнечное Олейна;1 л;Бакалея;Магнит;149.99;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/d9/e5/a7c8f6b4d9e5a7c8f6b4d9e5a7c8.jpg
+OIL-01;Масло подсолнечное Олейна;1 л;Бакалея;Байрам;147.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/d9/e5/a7c8f6b4d9e5a7c8f6b4d9e5a7c8.jpg
+OIL-01;Масло подсолнечное Олейна;1 л;Бакалея;Чижик;152.50;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/d9/e5/a7c8f6b4d9e5a7c8f6b4d9e5a7c8.jpg
+BUCKWHEAT-01;Крупа гречневая Увелка;800 г;Бакалея;Пятёрочка;109.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/a6/d4/f8b9c7e5a6d4f8b9c7e5a6d4f8b9.jpg
+BUCKWHEAT-01;Крупа гречневая Увелка;800 г;Бакалея;Магнит;104.50;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/a6/d4/f8b9c7e5a6d4f8b9c7e5a6d4f8b9.jpg
+BUCKWHEAT-01;Крупа гречневая Увелка;800 г;Бакалея;Байрам;99.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/a6/d4/f8b9c7e5a6d4f8b9c7e5a6d4f8b9.jpg
+BUCKWHEAT-01;Крупа гречневая Увелка;800 г;Бакалея;Чижик;107.50;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/a6/d4/f8b9c7e5a6d4f8b9c7e5a6d4f8b9.jpg
+RICE-01;Рис длиннозерный Мистраль;900 г;Бакалея;Пятёрочка;124.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/b8/e7/c5d9a6f4b8e7c5d9a6f4b8e7c5d9.jpg
+RICE-01;Рис длиннозерный Мистраль;900 г;Бакалея;Магнит;119.50;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/b8/e7/c5d9a6f4b8e7c5d9a6f4b8e7c5d9.jpg
+RICE-01;Рис длиннозерный Мистраль;900 г;Бакалея;Чижик;122.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/b8/e7/c5d9a6f4b8e7c5d9a6f4b8e7c5d9.jpg
+RICE-01;Рис длиннозерный Мистраль;900 г;Бакалея;Байрам;116.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/b8/e7/c5d9a6f4b8e7c5d9a6f4b8e7c5d9.jpg
+FLOUR-01;Мука пшеничная Makfa высший сорт;2 кг;Бакалея;Пятёрочка;134.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/c9/f6/d4a7b8e5c9f6d4a7b8e5c9f6d4a7.jpg
+FLOUR-01;Мука пшеничная Makfa высший сорт;2 кг;Бакалея;Магнит;129.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/c9/f6/d4a7b8e5c9f6d4a7b8e5c9f6d4a7.jpg
+FLOUR-01;Мука пшеничная Makfa высший сорт;2 кг;Бакалея;Байрам;124.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/c9/f6/d4a7b8e5c9f6d4a7b8e5c9f6d4a7.jpg
+FLOUR-01;Мука пшеничная Makfa высший сорт;2 кг;Бакалея;Чижик;131.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/c9/f6/d4a7b8e5c9f6d4a7b8e5c9f6d4a7.jpg
+SUGAR-01;Сахар-песок;1 кг;Бакалея;Пятёрочка;74.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/d7/a5/b9e6c8f4d7a5b9e6c8f4d7a5b9e6.jpg
+SUGAR-01;Сахар-песок;1 кг;Бакалея;Магнит;71.50;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/d7/a5/b9e6c8f4d7a5b9e6c8f4d7a5b9e6.jpg
+SUGAR-01;Сахар-песок;1 кг;Бакалея;Чижик;73.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/d7/a5/b9e6c8f4d7a5b9e6c8f4d7a5b9e6.jpg
+SUGAR-01;Сахар-песок;1 кг;Бакалея;Байрам;69.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/d7/a5/b9e6c8f4d7a5b9e6c8f4d7a5b9e6.jpg
+KEFIR-01;Кефир Простоквашино 2.5%;900 мл;Молочные продукты;Пятёрочка;84.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/e6/c8/d4f7a9b5e6c8d4f7a9b5e6c8d4f7.jpg
+KEFIR-01;Кефир Простоквашино 2.5%;900 мл;Молочные продукты;Магнит;81.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/e6/c8/d4f7a9b5e6c8d4f7a9b5e6c8d4f7.jpg
+KEFIR-01;Кефир Простоквашино 2.5%;900 мл;Молочные продукты;Байрам;78.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/e6/c8/d4f7a9b5e6c8d4f7a9b5e6c8d4f7.jpg
+KEFIR-01;Кефир Простоквашино 2.5%;900 мл;Молочные продукты;Чижик;83.50;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/e6/c8/d4f7a9b5e6c8d4f7a9b5e6c8d4f7.jpg
+SOUR-01;Сметана Простоквашино 15%;300 г;Молочные продукты;Пятёрочка;89.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/f5/d9/b7a6c8e4f5d9b7a6c8e4f5d9b7a6.jpg
+SOUR-01;Сметана Простоквашино 15%;300 г;Молочные продукты;Магнит;86.50;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/f5/d9/b7a6c8e4f5d9b7a6c8e4f5d9b7a6.jpg
+SOUR-01;Сметана Простоквашино 15%;300 г;Молочные продукты;Чижик;88.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/f5/d9/b7a6c8e4f5d9b7a6c8e4f5d9b7a6.jpg
+SOUR-01;Сметана Простоквашино 15%;300 г;Молочные продукты;Байрам;84.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/f5/d9/b7a6c8e4f5d9b7a6c8e4f5d9b7a6.jpg
+YOGURT-01;Йогурт питьевой Активиа клубника;290 г;Молочные продукты;Пятёрочка;64.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/a8/e6/c7d5f9b4a8e6c7d5f9b4a8e6c7d5.jpg
+YOGURT-01;Йогурт питьевой Активиа клубника;290 г;Молочные продукты;Магнит;62.50;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/a8/e6/c7d5f9b4a8e6c7d5f9b4a8e6c7d5.jpg
+YOGURT-01;Йогурт питьевой Активиа клубника;290 г;Молочные продукты;Байрам;59.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/a8/e6/c7d5f9b4a8e6c7d5f9b4a8e6c7d5.jpg
+YOGURT-01;Йогурт питьевой Активиа клубника;290 г;Молочные продукты;Чижик;63.50;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/a8/e6/c7d5f9b4a8e6c7d5f9b4a8e6c7d5.jpg
+TVOROG-01;Творог Простоквашино 5%;220 г;Молочные продукты;Пятёрочка;99.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/b9/f7/d8a5c6e4b9f7d8a5c6e4b9f7d8a5.jpg
+TVOROG-01;Творог Простоквашино 5%;220 г;Молочные продукты;Магнит;96.50;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/b9/f7/d8a5c6e4b9f7d8a5c6e4b9f7d8a5.jpg
+TVOROG-01;Творог Простоквашино 5%;220 г;Молочные продукты;Чижик;98.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/b9/f7/d8a5c6e4b9f7d8a5c6e4b9f7d8a5.jpg
+TVOROG-01;Творог Простоквашино 5%;220 г;Молочные продукты;Байрам;93.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/b9/f7/d8a5c6e4b9f7d8a5c6e4b9f7d8a5.jpg
+CHEESE-02;Сыр Гауда 45%;200 г;Молочные продукты;Пятёрочка;169.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/c8/e5/a9d7f6b4c8e5a9d7f6b4c8e5a9d7.jpg
+CHEESE-02;Сыр Гауда 45%;200 г;Молочные продукты;Магнит;164.50;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/c8/e5/a9d7f6b4c8e5a9d7f6b4c8e5a9d7.jpg
+CHEESE-02;Сыр Гауда 45%;200 г;Молочные продукты;Байрам;159.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/c8/e5/a9d7f6b4c8e5a9d7f6b4c8e5a9d7.jpg
+CHEESE-02;Сыр Гауда 45%;200 г;Молочные продукты;Чижик;167.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/c8/e5/a9d7f6b4c8e5a9d7f6b4c8e5a9d7.jpg
+TEA-01;Чай черный Ahmad Tea Classic;100 пак;Напитки;Пятёрочка;279.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/f7/b8/e6a9c5d4f7b8e6a9c5d4f7b8e6a9.jpg
+TEA-01;Чай черный Ahmad Tea Classic;100 пак;Напитки;Магнит;269.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/f7/b8/e6a9c5d4f7b8e6a9c5d4f7b8e6a9.jpg
+TEA-01;Чай черный Ahmad Tea Classic;100 пак;Напитки;Байрам;259.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/f7/b8/e6a9c5d4f7b8e6a9c5d4f7b8e6a9.jpg
+TEA-01;Чай черный Ahmad Tea Classic;100 пак;Напитки;Чижик;274.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/f7/b8/e6a9c5d4f7b8e6a9c5d4f7b8e6a9.jpg
+COFFEE-01;Кофе растворимый Nescafe Classic;190 г;Напитки;Пятёрочка;549.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/d8/c6/a4f9b7e5d8c6a4f9b7e5d8c6a4f9.jpg
+COFFEE-01;Кофе растворимый Nescafe Classic;190 г;Напитки;Магнит;539.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/d8/c6/a4f9b7e5d8c6a4f9b7e5d8c6a4f9.jpg
+COFFEE-01;Кофе растворимый Nescafe Classic;190 г;Напитки;Чижик;544.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/d8/c6/a4f9b7e5d8c6a4f9b7e5d8c6a4f9.jpg
+JUICE-01;Сок яблочный Добрый;1 л;Напитки;Пятёрочка;99.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/e5/a7/c9f8b6d4e5a7c9f8b6d4e5a7c9f8.jpg
+JUICE-01;Сок яблочный Добрый;1 л;Напитки;Магнит;96.50;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/e5/a7/c9f8b6d4e5a7c9f8b6d4e5a7c9f8.jpg
+JUICE-01;Сок яблочный Добрый;1 л;Напитки;Байрам;92.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/e5/a7/c9f8b6d4e5a7c9f8b6d4e5a7c9f8.jpg
+JUICE-01;Сок яблочный Добрый;1 л;Напитки;Чижик;97.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/e5/a7/c9f8b6d4e5a7c9f8b6d4e5a7c9f8.jpg
+WATER-01;Вода минеральная Архыз негазированная;1.5 л;Напитки;Пятёрочка;49.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/f8/d6/b9a7e4c5f8d6b9a7e4c5f8d6b9a7.jpg
+WATER-01;Вода минеральная Архыз негазированная;1.5 л;Напитки;Магнит;46.50;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/f8/d6/b9a7e4c5f8d6b9a7e4c5f8d6b9a7.jpg
+WATER-01;Вода минеральная Архыз негазированная;1.5 л;Напитки;Байрам;44.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/f8/d6/b9a7e4c5f8d6b9a7e4c5f8d6b9a7.jpg
+WATER-01;Вода минеральная Архыз негазированная;1.5 л;Напитки;Чижик;48.50;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/f8/d6/b9a7e4c5f8d6b9a7e4c5f8d6b9a7.jpg
+APPLE-01;Яблоки Гренни Смит;1 кг;Овощи и фрукты;Пятёрочка;159.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/a7/e5/c9d8f6b4a7e5c9d8f6b4a7e5c9d8.jpg
+APPLE-01;Яблоки Гренни Смит;1 кг;Овощи и фрукты;Магнит;149.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/a7/e5/c9d8f6b4a7e5c9d8f6b4a7e5c9d8.jpg
+APPLE-01;Яблоки Гренни Смит;1 кг;Овощи и фрукты;Байрам;139.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/a7/e5/c9d8f6b4a7e5c9d8f6b4a7e5c9d8.jpg
+BANANA-01;Бананы;1 кг;Овощи и фрукты;Пятёрочка;89.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/b8/d7/a6f9c5e4b8d7a6f9c5e4b8d7a6f9.jpg
+BANANA-01;Бананы;1 кг;Овощи и фрукты;Магнит;84.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/b8/d7/a6f9c5e4b8d7a6f9c5e4b8d7a6f9.jpg
+BANANA-01;Бананы;1 кг;Овощи и фрукты;Чижик;87.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/b8/d7/a6f9c5e4b8d7a6f9c5e4b8d7a6f9.jpg
+BANANA-01;Бананы;1 кг;Овощи и фрукты;Байрам;82.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/b8/d7/a6f9c5e4b8d7a6f9c5e4b8d7a6f9.jpg
+POTATO-01;Картофель мытый;2.5 кг;Овощи и фрукты;Пятёрочка;149.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/c9/e6/d5a8b7f4c9e6d5a8b7f4c9e6d5a8.jpg
+POTATO-01;Картофель мытый;2.5 кг;Овощи и фрукты;Магнит;139.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/c9/e6/d5a8b7f4c9e6d5a8b7f4c9e6d5a8.jpg
+POTATO-01;Картофель мытый;2.5 кг;Овощи и фрукты;Байрам;129.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/c9/e6/d5a8b7f4c9e6d5a8b7f4c9e6d5a8.jpg
+CARROT-01;Морковь;1 кг;Овощи и фрукты;Пятёрочка;49.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/d8/a5/f7b6c9e4d8a5f7b6c9e4d8a5f7b6.jpg
+CARROT-01;Морковь;1 кг;Овощи и фрукты;Магнит;44.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/d8/a5/f7b6c9e4d8a5f7b6c9e4d8a5f7b6.jpg
+CARROT-01;Морковь;1 кг;Овощи и фрукты;Чижик;47.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/d8/a5/f7b6c9e4d8a5f7b6c9e4d8a5f7b6.jpg
+ONION-01;Лук репчатый;1 кг;Овощи и фрукты;Пятёрочка;39.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/e7/c9/a6d5f8b4e7c9a6d5f8b4e7c9a6d5.jpg
+ONION-01;Лук репчатый;1 кг;Овощи и фрукты;Магнит;36.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/e7/c9/a6d5f8b4e7c9a6d5f8b4e7c9a6d5.jpg
+ONION-01;Лук репчатый;1 кг;Овощи и фрукты;Байрам;34.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/e7/c9/a6d5f8b4e7c9a6d5f8b4e7c9a6d5.jpg
+TOMATO-01;Томаты на ветке;500 г;Овощи и фрукты;Пятёрочка;149.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/f6/d8/b7a9e5c4f6d8b7a9e5c4f6d8b7a9.jpg
+TOMATO-01;Томаты на ветке;500 г;Овощи и фрукты;Магнит;139.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/f6/d8/b7a9e5c4f6d8b7a9e5c4f6d8b7a9.jpg
+TOMATO-01;Томаты на ветке;500 г;Овощи и фрукты;Чижик;144.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/f6/d8/b7a9e5c4f6d8b7a9e5c4f6d8b7a9.jpg
+CUCUMBER-01;Огурцы свежие;1 кг;Овощи и фрукты;Пятёрочка;119.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/a5/c8/e7d6f9b4a5c8e7d6f9b4a5c8e7d6.jpg
+CUCUMBER-01;Огурцы свежие;1 кг;Овощи и фрукты;Магнит;109.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/a5/c8/e7d6f9b4a5c8e7d6f9b4a5c8e7d6.jpg
+CUCUMBER-01;Огурцы свежие;1 кг;Овощи и фрукты;Байрам;99.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/a5/c8/e7d6f9b4a5c8e7d6f9b4a5c8e7d6.jpg
+SAUSAGE-01;Сосиски Останкино Молочные;400 г;Мясо и птица;Пятёрочка;199.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/b7/f9/d6a8e5c4b7f9d6a8e5c4b7f9d6a8.jpg
+SAUSAGE-01;Сосиски Останкино Молочные;400 г;Мясо и птица;Магнит;189.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/b7/f9/d6a8e5c4b7f9d6a8e5c4b7f9d6a8.jpg
+SAUSAGE-01;Сосиски Останкино Молочные;400 г;Мясо и птица;Чижик;194.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/b7/f9/d6a8e5c4b7f9d6a8e5c4b7f9d6a8.jpg
+MINCED-01;Фарш говяжий охлажденный;500 г;Мясо и птица;Пятёрочка;269.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/c8/e5/a7d9f6b4c8e5a7d9f6b4c8e5a7d9.jpg
+MINCED-01;Фарш говяжий охлажденный;500 г;Мясо и птица;Магнит;259.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/c8/e5/a7d9f6b4c8e5a7d9f6b4c8e5a7d9.jpg
+MINCED-01;Фарш говяжий охлажденный;500 г;Мясо и птица;Байрам;249.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/c8/e5/a7d9f6b4c8e5a7d9f6b4c8e5a7d9.jpg
+PORK-01;Свинина вырезка охлажденная;1 кг;Мясо и птица;Пятёрочка;459.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/d9/f6/b8a7e5c4d9f6b8a7e5c4d9f6b8a7.jpg
+PORK-01;Свинина вырезка охлажденная;1 кг;Мясо и птица;Магнит;449.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/d9/f6/b8a7e5c4d9f6b8a7e5c4d9f6b8a7.jpg
+PORK-01;Свинина вырезка охлажденная;1 кг;Мясо и птица;Чижик;454.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/d9/f6/b8a7e5c4d9f6b8a7e5c4d9f6b8a7.jpg
+SALT-01;Соль поваренная пищевая;1 кг;Бакалея;Пятёрочка;29.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/e8/a7/c9d6f5b4e8a7c9d6f5b4e8a7c9d6.jpg
+SALT-01;Соль поваренная пищевая;1 кг;Бакалея;Магнит;27.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/e8/a7/c9d6f5b4e8a7c9d6f5b4e8a7c9d6.jpg
+SALT-01;Соль поваренная пищевая;1 кг;Бакалея;Байрам;25.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/e8/a7/c9d6f5b4e8a7c9d6f5b4e8a7c9d6.jpg
+SALT-01;Соль поваренная пищевая;1 кг;Бакалея;Чижик;28.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/e8/a7/c9d6f5b4e8a7c9d6f5b4e8a7c9d6.jpg
+COOKIE-01;Печенье Юбилейное молочное;313 г;Бакалея;Пятёрочка;79.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/f9/b8/d7a6e5c4f9b8d7a6e5c4f9b8d7a6.jpg
+COOKIE-01;Печенье Юбилейное молочное;313 г;Бакалея;Магнит;74.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/f9/b8/d7a6e5c4f9b8d7a6e5c4f9b8d7a6.jpg
+COOKIE-01;Печенье Юбилейное молочное;313 г;Бакалея;Чижик;77.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/f9/b8/d7a6e5c4f9b8d7a6e5c4f9b8d7a6.jpg
+COOKIE-01;Печенье Юбилейное молочное;313 г;Бакалея;Байрам;72.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/f9/b8/d7a6e5c4f9b8d7a6e5c4f9b8d7a6.jpg
+MAYO-01;Майонез Провансаль Мечта хозяйки 67%;400 мл;Бакалея;Пятёрочка;89.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/a6/c9/e8d7f5b4a6c9e8d7f5b4a6c9e8d7.jpg
+MAYO-01;Майонез Провансаль Мечта хозяйки 67%;400 мл;Бакалея;Магнит;84.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/a6/c9/e8d7f5b4a6c9e8d7f5b4a6c9e8d7.jpg
+MAYO-01;Майонез Провансаль Мечта хозяйки 67%;400 мл;Бакалея;Байрам;79.90;https://cdn-img.perekrestok.ru/i/800x800-fit/xdelivery/files/a6/c9/e8d7f5b4a6c9e8d7f5b4a6c9e8d7.jpg

@@ -1,0 +1,82 @@
+QLabel[role="brandWord"] { font-size: 28px; font-weight: 750; color: $text; }
+QLabel[role="brandCaption"] { font-size: 14px; color: $text; }
+QLabel[role="heroTitle"] { font-size: 34px; font-weight: 750; color: #FFF9F1; }
+QLabel[role="heroText"] { font-size: 15px; color: #FFF8EB; }
+QLabel[role="metricCaption"] { font-size: 13px; line-height: 1.05; }
+QLabel[role="previewItem"] { font-size: 13px; }
+QLabel[role="previewDone"] { color: $on_accent; background: $active; border-radius: 6px; font-weight: 800; }
+QLabel[role="previewOpen"] { background: $card; border: 1px solid $muted; border-radius: 6px; }
+QLabel[role="offerTitle"] { font-size: 13px; font-weight: 720; }
+QLabel[role="offerMeta"] { font-size: 11px; color: $muted; }
+QLabel[role="offerPrice"] { font-size: 15px; font-weight: 750; }
+QLabel[role="offerDifference"] { background: $offer_bg; color: $offer_text; padding: 2px 6px;
+    border-radius: 7px; font-size: 11px; font-weight: 700; }
+QLabel[role="toast"] { padding: 7px 14px; border-radius: 10px;
+    border: 1px solid $border; background: $soft; color: $text; }
+QFrame[role="homePaper"], QFrame[role="homeMetric"], QFrame[role="homeOffer"] {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 $card, stop:1 $warm_card);
+    border: 1px solid $border; border-radius: 20px;
+}
+QFrame[role="homeOffer"], QFrame[role="homeMetric"] { border-radius: 15px; }
+QFrame[role="goldMetric"] { background: $soft; border: 1px solid $border; border-radius: 15px; }
+QFrame[role="tabBar"] { background: $nav_card; border: 1px solid $nav_border; border-radius: 31px; }
+QToolButton[role="tab"] {
+    background: transparent; border: 1px solid transparent; border-radius: 28px;
+    padding: 2px 6px; color: $text; font-size: 13px; font-weight: 650;
+    min-height: 56px;   /* 56 + padding 4 + border 2 = 62 px */
+}
+QToolButton[role="tab"]:hover { background: $hover; border-color: $border; }
+QToolButton[role="tab"]:checked {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 $nav_active_top, stop:1 $nav_active_bottom);
+    color: #FFFCF4; border: 1px solid $nav_active_border;
+}
+QToolButton[role="tab"]:focus { border-color: $accent; }
+QFrame[role="themeSwitch"] { background: $nav_card; border: 1px solid $nav_border; border-radius: 17px; }
+QPushButton[role="dayMode"], QPushButton[role="nightMode"], QPushButton[role="headerAction"] {
+    padding: 0; min-height: 0; background: transparent; border: 1px solid transparent; border-radius: 14px;
+}
+QPushButton[role="dayMode"]:hover, QPushButton[role="nightMode"]:hover, QPushButton[role="headerAction"]:hover {
+    border-color: $accent;
+}
+QPushButton[role="dayMode"]:checked { background: #B48B39; border-color: #DDBF73; }
+QPushButton[role="nightMode"]:checked { background: #9450D0; border-color: #BD75ED; }
+QPushButton[role="heroAction"] {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 $hero_cta_left, stop:1 $hero_cta_right);
+    border: 1px solid $hero_cta_right; color: $hero_cta_text; border-radius: 17px;
+    padding: 6px 20px; font-size: 15px; font-weight: 720; min-height: 23px;
+}
+QPushButton[role="heroAction"]:hover { border-color: #FFF7DA; color: $hero_cta_text; }
+QPushButton[role="softAction"] {
+    background: $soft; border: 1px solid $border; color: $text; min-height: 18px;
+    border-radius: 14px; padding: 5px 12px;
+}
+QPushButton[role="linkAction"] { background: transparent; border-color: transparent; color: $accent; padding: 2px 6px; }
+QPushButton[role="linkAction"]:hover, QPushButton[role="softAction"]:hover { border-color: $accent; }
+QPushButton[role="bannerAction"] { background: $nav_active_top; color: #FFFCF4; border-radius: 15px;
+    border-color: $nav_active_top; }
+QPushButton[role="bannerAction"]:hover { border-color: $gold; }
+QPushButton[role="segment"], QPushButton[role="filterAll"], QCheckBox[role="chainFilter"] {
+    background: $warm_card; border: 1px solid $nav_border; border-radius: 13px;
+    padding: 6px 11px; min-height: 20px; font-size: 13px;
+}
+QPushButton[role="segment"]:checked, QCheckBox[role="chainFilter"]:checked {
+    background: $soft; color: $text; border-color: $accent;
+}
+QPushButton[role="filterAll"]:checked { background: $map_chip; color: #23182D; border-color: $accent; }
+QCheckBox[role="chainFilter"]:hover, QPushButton[role="segment"]:hover,
+QPushButton[role="filterAll"]:hover { border-color: $accent; }
+QFrame[role="mapFrame"], QFrame[role="mapSidebar"], QFrame[role="mapDrawer"] {
+    background: $warm_card; border: 1px solid $nav_border; border-radius: 21px;
+}
+QFrame[role="mapSidebar"], QFrame[role="mapDrawer"] { border-radius: 15px; }
+QLabel[role="mapHeading"] { font-size: 26px; font-weight: 740; }
+QLabel[role="mapCaption"] { color: $muted; font-size: 14px; }
+QLineEdit[role="mapSearch"] { border: 1px solid $nav_border; border-radius: 16px; padding-left: 14px; }
+QPushButton[role="networkRow"] {
+    background: transparent; border: 1px solid transparent; border-radius: 10px;
+    text-align: left; padding: 7px 8px; font-size: 13px; 
+}
+QPushButton[role="networkRow"]:hover, QPushButton[role="networkRow"]:checked {
+    background: $soft; border-color: $nav_border;
+}
+

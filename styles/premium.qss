@@ -1,0 +1,421 @@
+/* «Выгодно» — спокойная продуктовая тема: хвойный зелёный и тёплые нейтральные поверхности. */
+* {
+    font-family: "Segoe UI", "Arial", sans-serif;
+}
+QWidget {
+    color: #26382B;
+    font-size: 10pt;
+}
+QMainWindow,
+QWidget#centralwidget,
+QWidget#mainArea,
+QWidget#CartPage,
+QWidget#ComparePage,
+QWidget#BudgetPage,
+QWidget#MapPage,
+QStackedWidget,
+QScrollArea,
+QScrollArea QWidget#qt_scrollarea_viewport {
+    background-color: #F4F5F0;
+    color: #26382B;
+}
+QLabel {
+    background: transparent;
+    padding: 0;
+}
+
+/* Верхняя фирменная панель */
+QFrame#brandHeaderFrame {
+    background: #173D2B;
+    border: none;
+    border-bottom: 1px solid #294F39;
+}
+QLabel#brandLabel {
+    color: #F7FAF4;
+    font-size: 20pt;
+    font-weight: 750;
+    letter-spacing: 0.2px;
+}
+QLabel#cityLabel {
+    color: #E5EEE3;
+    background: #254D36;
+    border: 1px solid #42684D;
+    border-radius: 12px;
+    padding: 5px 13px;
+    font-size: 9pt;
+    font-weight: 650;
+}
+
+/* Основная навигация */
+QFrame#bottomNavFrame {
+    background: #FFFFFF;
+    border: none;
+    border-top: 1px solid #E1E6DE;
+}
+QToolButton#nav_catalog,
+QToolButton#nav_cart,
+QToolButton#nav_compare,
+QToolButton#nav_map,
+QToolButton#nav_budget {
+    color: #78867A;
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 14px;
+    padding: 5px 15px 4px 15px;
+    font-size: 8.5pt;
+    font-weight: 600;
+    min-width: 82px;
+}
+QToolButton#nav_catalog:hover,
+QToolButton#nav_cart:hover,
+QToolButton#nav_compare:hover,
+QToolButton#nav_map:hover,
+QToolButton#nav_budget:hover {
+    color: #1C5637;
+    background: #F2F6F0;
+}
+QToolButton#nav_catalog:checked,
+QToolButton#nav_cart:checked,
+QToolButton#nav_compare:checked,
+QToolButton#nav_map:checked,
+QToolButton#nav_budget:checked {
+    color: #17452F;
+    background: #EAF2E7;
+    border: 1px solid #D4E2D1;
+    font-weight: 700;
+}
+
+/* Заголовки страниц */
+QLabel#pageTitle,
+QLabel#pageTitleLabel,
+QLabel#titleLabel,
+QLabel#dialogTitleLabel {
+    color: #193C2A;
+    font-size: 23pt;
+    font-weight: 720;
+    padding: 0;
+}
+QLabel#pageSubtitle,
+QLabel#pageSubtitleLabel,
+QLabel#descriptionLabel {
+    color: #738174;
+    font-size: 9.5pt;
+}
+
+/* Карточки-счётчики каталога */
+QFrame#catalogStatsFrame {
+    background: transparent;
+    border: none;
+}
+QFrame#catalogStatCard {
+    background: #FFFFFF;
+    border: 1px solid #E2E8DF;
+    border-radius: 13px;
+}
+QLabel#catalogStatCaption {
+    color: #7B887B;
+    font-size: 7.7pt;
+    font-weight: 750;
+    letter-spacing: 0.6px;
+}
+QLabel#catalogStatValue {
+    color: #1B5134;
+    font-size: 18pt;
+    font-weight: 750;
+}
+
+/* Поля ввода */
+QLineEdit,
+QComboBox,
+QSpinBox,
+QDoubleSpinBox {
+    background: #FFFFFF;
+    color: #26382B;
+    border: 1px solid #D9E1D6;
+    border-radius: 10px;
+    padding: 8px 12px;
+    min-height: 25px;
+    selection-background-color: #DCEBDC;
+    selection-color: #173D2B;
+}
+QLineEdit:focus,
+QComboBox:focus,
+QSpinBox:focus,
+QDoubleSpinBox:focus {
+    border: 1px solid #709477;
+    background: #FFFFFF;
+}
+QLineEdit::placeholder {
+    color: #A1ACA0;
+}
+QComboBox::drop-down,
+QSpinBox::up-button,
+QSpinBox::down-button,
+QDoubleSpinBox::up-button,
+QDoubleSpinBox::down-button {
+    border: none;
+    width: 24px;
+}
+QComboBox QAbstractItemView {
+    background: #FFFFFF;
+    color: #26382B;
+    border: 1px solid #D9E1D6;
+    selection-background-color: #EAF2E7;
+    selection-color: #173D2B;
+    padding: 5px;
+}
+
+/* Кнопки и состояния */
+QPushButton {
+    background: #EDF1EA;
+    color: #34503B;
+    border: 1px solid #DCE4D9;
+    border-radius: 10px;
+    padding: 9px 16px;
+    min-height: 23px;
+    font-size: 9.3pt;
+    font-weight: 650;
+}
+QPushButton:hover {
+    background: #E4ECE1;
+    border-color: #C9D8C6;
+}
+QPushButton:pressed {
+    background: #D8E5D5;
+}
+QPushButton:disabled {
+    color: #AAB3A8;
+    background: #F1F3EF;
+    border-color: #E5E9E2;
+}
+QPushButton#importCatalogButton,
+QPushButton#addToCartButton,
+QPushButton#compareButton,
+QPushButton#runButton,
+QPushButton#addProductButton,
+QPushButton#addButton,
+QPushButton#compareCartButton,
+QPushButton#searchButton {
+    background: #1C5637;
+    color: #F8FBF6;
+    border: 1px solid #1C5637;
+    border-radius: 10px;
+    font-weight: 700;
+}
+QPushButton#importCatalogButton:hover,
+QPushButton#addToCartButton:hover,
+QPushButton#compareButton:hover,
+QPushButton#runButton:hover,
+QPushButton#addProductButton:hover,
+QPushButton#addButton:hover,
+QPushButton#compareCartButton:hover,
+QPushButton#searchButton:hover {
+    background: #16472D;
+    border-color: #16472D;
+}
+QPushButton#removeProductButton,
+QPushButton#removeItemButton {
+    color: #8B5548;
+    background: #FBF2EE;
+    border-color: #EEDDD5;
+}
+
+/* Таблицы товаров, корзины и сравнения */
+QTableWidget {
+    background: #FFFFFF;
+    alternate-background-color: #FBFCF9;
+    color: #2B3E30;
+    border: 1px solid #E0E7DD;
+    border-radius: 13px;
+    gridline-color: transparent;
+    selection-background-color: #E7F0E4;
+    selection-color: #193C2A;
+    outline: 0;
+    font-size: 9.5pt;
+}
+QTableWidget::item {
+    padding: 9px 12px;
+    border: none;
+    border-bottom: 1px solid #F0F3ED;
+}
+QTableWidget::item:selected {
+    background: #E7F0E4;
+    color: #193C2A;
+}
+QHeaderView::section {
+    background: #F0F4ED;
+    color: #657466;
+    border: none;
+    border-bottom: 1px solid #E0E7DD;
+    padding: 12px 11px;
+    min-height: 23px;
+    font-size: 8.3pt;
+    font-weight: 750;
+}
+QTableCornerButton::section {
+    background: #F0F4ED;
+    border: none;
+}
+
+/* Подбор корзины и поясняющие подписи */
+QLabel#budgetCaptionLabel,
+QLabel#toleranceCaptionLabel,
+QLabel#modeCaptionLabel,
+QLabel#productCaptionLabel,
+QLabel#quantityCaptionLabel {
+    color: #788579;
+    font-size: 8pt;
+    font-weight: 750;
+    letter-spacing: 0.3px;
+}
+QLabel#maximumBudgetLabel {
+    color: #315C3C;
+    font-size: 9.5pt;
+    font-weight: 650;
+    padding-top: 3px;
+}
+QLabel#basketTitleLabel,
+QLabel#resultHeadingLabel {
+    color: #1E3B29;
+    font-size: 14pt;
+    font-weight: 700;
+}
+QLabel#routeNoteLabel {
+    color: #315C3C;
+    font-size: 9pt;
+    font-weight: 700;
+}
+QLabel#resultStatusLabel {
+    color: #617467;
+    font-size: 9pt;
+}
+QLabel#basketHintLabel,
+QLabel#routeNoteTextLabel,
+QLabel#csvHintLabel,
+QLabel#disclaimerLabel,
+QLabel#mapStatusLabel {
+    color: #7B887B;
+    font-size: 8.5pt;
+}
+QLabel#statusLabel {
+    color: #708071;
+    font-size: 8.5pt;
+    padding: 5px 2px 0 2px;
+}
+QLabel#resultTotalLabel,
+QLabel#totalValueLabel {
+    color: #1B5637;
+    background: #EDF4EA;
+    border: 1px solid #DDE9D8;
+    border-radius: 10px;
+    padding: 5px 12px;
+    font-size: 21pt;
+    font-weight: 750;
+}
+QLabel#summaryLabel {
+    color: #315C3C;
+    background: #EDF4EA;
+    border: 1px solid #DDE9D8;
+    border-radius: 11px;
+    padding: 13px 15px;
+    font-size: 10pt;
+    font-weight: 650;
+}
+QLabel#totalCaption {
+    color: #68796B;
+    font-size: 9.5pt;
+    font-weight: 650;
+}
+QLabel#itemsCountLabel {
+    color: #758274;
+    font-size: 9pt;
+}
+
+/* Поверхности, карта и поясняющие блоки */
+QFrame#settingsFrame,
+QFrame#footnoteFrame,
+QFrame#mapToolbarFrame,
+QFrame#mapHost {
+    background: #FFFFFF;
+    border: 1px solid #E0E7DD;
+    border-radius: 13px;
+}
+QFrame#footnoteFrame {
+    background: #EDF4EA;
+    border-left: 3px solid #789477;
+}
+QLabel#mapPlaceholderLabel,
+QLabel#mapSetupMessage {
+    color: #607263;
+    background: #F7F9F5;
+    padding: 30px;
+    font-size: 10pt;
+}
+QLabel#mapProviderLabel {
+    color: #55705A;
+    background: #EDF4EA;
+    border: 1px solid #DCE8D8;
+    border-radius: 10px;
+    padding: 8px 12px;
+    font-size: 8pt;
+    font-weight: 750;
+}
+QLabel#emptyCatalogLabel {
+    color: #58705B;
+    background: #FFFFFF;
+    border: 1px dashed #C5D4C1;
+    border-radius: 15px;
+    padding: 25px;
+    font-size: 10.5pt;
+    font-weight: 600;
+}
+
+/* Прокрутка, всплывающие окна */
+QScrollArea {
+    border: none;
+    background: #F4F5F0;
+}
+QScrollBar:vertical {
+    background: #EDF1EA;
+    width: 9px;
+    margin: 0;
+    border-radius: 4px;
+}
+QScrollBar::handle:vertical {
+    background: #C6D3C2;
+    min-height: 32px;
+    border-radius: 4px;
+}
+QScrollBar::handle:vertical:hover {
+    background: #AEBFA9;
+}
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical {
+    height: 0;
+}
+QScrollBar:horizontal {
+    background: #EDF1EA;
+    height: 9px;
+    margin: 0;
+    border-radius: 4px;
+}
+QScrollBar::handle:horizontal {
+    background: #C6D3C2;
+    min-width: 32px;
+    border-radius: 4px;
+}
+QScrollBar::add-line:horizontal,
+QScrollBar::sub-line:horizontal {
+    width: 0;
+}
+QToolTip {
+    background: #173D2B;
+    color: #F7FAF5;
+    border: 1px solid #66836B;
+    padding: 7px 9px;
+}
+QMessageBox,
+QDialog {
+    background: #F4F5F0;
+    color: #26382B;
+}
